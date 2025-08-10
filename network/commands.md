@@ -1,7 +1,7 @@
 
 # Comandos de Rede no Linux (Zsh)
 
-Este README reúne os principais comandos de rede usados no Linux, especialmente no shell Zsh, com exemplos práticos e casos de uso comuns. Útil para administração, troubleshooting e análise de redes.
+Este README reúne os principais comandos de rede usados no Linux, com exemplos práticos e casos de uso comuns. Útil para administração, troubleshooting e análise de redes.
 
 ---
 
